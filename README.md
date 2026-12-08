@@ -68,6 +68,3 @@ Each notebook builds toward progressively more advanced topics, moving from core
 ## Notes
 
 - These notebooks are educational examples. Training time and results may vary depending on hardware, package versions, and random seed values.
-- Some examples require internet access to download datasets or pretrained models.
-- The DQN notebook trains for 250 episodes and plots CartPole-v1 episode durations.
-- The Transformer notebook uses a custom dataset of approximately 390 positive and negative text examples and reports training and test accuracy after 100 epochs.
